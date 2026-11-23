@@ -1,6 +1,6 @@
 ## 👋 Salut ! Moi c’est Doudou Cissé NDIAYE
 
-🎓 Étudiant en Master 1 Innovation, Entreprise, Société – parcours Data Science à l’Université Paris Nanterre  
+🎓 Étudiant en Master 2 Innovation, Entreprise, Société – parcours Data Science à l’Université Paris Nanterre  
 📊 Passionné par la data, l’intelligence artificielle et la transformation digitale  
 💼 Intéressé par les applications de la data dans la finance et les grandes entreprises  
 🧠 Profil hybride : data, business et gestion de projet  
